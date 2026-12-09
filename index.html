@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线导航第一页发布 | 精选优质站点导航与发布指南</title>
+<meta name="description" content="在线导航第一页发布聚焦优质站点收录与导航发布，提供站点分类、提交规范、审核流程与运营经验，帮助站长高效完成导航发布。">
+<meta name="keywords" content="在线导航第一页发布,站点导航,网址收录,导航提交,站长发布">
+<meta name="theme-color" content="#1f4e8c">
+<link rel="canonical" href="https://www.daohang-firstpage.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "在线导航第一页发布",
+  "url": "https://www.daohang-firstpage.example/",
+  "description": "在线导航第一页发布，专注优质站点收录、导航发布与站长运营经验分享。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "第一页导航工作室",
+    "url": "https://www.daohang-firstpage.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-deep:#14345f;
+  --brand-light:#3f7bd4;
+  --accent:#e8833a;
+  --accent-soft:#fdf1e6;
+  --ink:#1c2430;
+  --ink-soft:#4a5566;
+  --line:#dde4ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,52,95,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-light);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,247,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.06rem;color:var(--brand-deep)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e6eefb;color:var(--brand-deep);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 85% 15%,rgba(63,123,212,.22),transparent 55%),
+    radial-gradient(circle at 10% 90%,rgba(232,131,58,.16),transparent 50%),
+    linear-gradient(160deg,#eef3fc 0%,#f7f9fd 60%,#fbf7f2 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);
+  color:var(--brand-deep);letter-spacing:.5px;
+}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-soft);max-width:38em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.85rem;color:var(--brand-deep);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:11px;font-size:.95rem;
+  font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,78,140,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:#eef3fc;color:var(--brand-deep)}
+.hero-card{
+  background:#fff;border-radius:18px;padding:1.2rem;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-card h2{font-size:1rem;margin-bottom:.8rem;color:var(--brand-deep)}
+.hc-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.hc-list li{
+  display:flex;align-items:center;gap:.6rem;font-size:.9rem;color:var(--ink-soft);
+  padding:.5rem .6rem;border-radius:9px;background:#f7f9fd;
+}
+.hc-list .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+.hero-visual img{border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--line)}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:720px;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(28,52,95,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d7f0}
+.card h3{margin-top:.2rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.6rem}
+.card .meta{font-size:.8rem;color:#7a8699}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:600;border-radius:6px;
+  padding:.12rem .55rem;background:var(--accent-soft);color:#b35d17;margin-bottom:.5rem;
+}
+.thumb{border-radius:10px;overflow:hidden;margin-bottom:.9rem;border:1px solid var(--line)}
+.thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.04)}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+.result-hint{font-size:.85rem;color:#7a8699;margin-bottom:1rem}
+
+/* Steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem;counter-reset:step}
+.steps li{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem 1.1rem 3.6rem;
+}
+.steps li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1.05rem;width:1.8rem;height:1.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.steps strong{color:var(--brand-deep)}
+
+/* Article / news list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:baseline;transition:border-color .18s,background .18s;
+}
+.news-list li:hover{border-color:#c6d7f0;background:#fbfcff}
+.news-list .date{font-size:.8rem;color:#7a8699;font-variant-numeric:tabular-nums}
+.news-list a{font-weight:600}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.95rem 2.6rem .95rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  position:relative;font-family:inherit;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:.85rem;font-size:1.2rem;color:var(--accent);
+  transition:transform .2s;line-height:1;
+}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:.2rem 0 1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,#2f66b0);
+  color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#d9e6f8;margin:0;max-width:40em}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-deep)}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* Footer */
+.site-footer{background:#132a4a;color:#c3d3ea;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#c3d3ea}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9fb3d1;
+}
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:90;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(20,52,95,.34);
+  opacity:0;pointer-events:none;transform:translateY(8px);transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1c2430;color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+  font-size:.88rem;z-index:150;opacity:0;pointer-events:none;transition:all .28s;
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Interaction buttons */
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:9px;padding:.35rem .8rem;font-size:.85rem;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.act-btn:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+.act-btn.liked{background:#fdeef3;border-color:#f2b6cb;color:#c2334f}
+.act-btn.saved{background:var(--accent-soft);border-color:#f0c79b;color:#b35d17}
+.act-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    background:#f5f7fb;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem 4vw 1rem;display:none;box-shadow:0 12px 20px rgba(28,52,95,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;font-size:1rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-card{order:2}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="在线导航第一页发布 首页">
+      <span class="logo-mark" aria-hidden="true">导航</span>
+      <span>第一页导航工作室</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">关于发布</a></li>
+        <li><a href="#catalog">导航精选</a></li>
+        <li><a href="#flow">发布流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">提交入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1 id="heroTitle">在线导航第一页发布</h1>
+        <p class="lead">在线导航第一页发布，是为站长与内容团队打造的站点收录窗口。我们以“第一页可见”为标准，整理优质工具站、资讯站与生活服务站，让每一次导航发布都真实可查、页面干净、访问顺畅。从提交、审核到上架展示，整个过程公开透明，帮助你的站点更快出现在用户打开浏览器后的第一页。</p>
+        <ul class="hero-tags">
+          <li>站点收录规范</li>
+          <li>第一页展示位</li>
+          <li>导航分类整理</li>
+          <li>站长发布指南</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#join">立即提交站点</a>
+          <a class="btn btn-ghost" href="#catalog">浏览导航精选</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <h2>今日发布看板</h2>
+          <ul class="hc-list">
+            <li><span class="dot" aria-hidden="true"></span>新增待审核站点 <strong>128</strong> 个</li>
+            <li><span class="dot" aria-hidden="true"></span>通过第一页展示位 <strong>36</strong> 个</li>
+            <li><span class="dot" aria-hidden="true"></span>本周导航分类更新 <strong>9</strong> 类</li>
+            <li><span class="dot" aria-hidden="true"></span>平均审核时长 <strong>18</strong> 小时</li>
+          </ul>
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=60" alt="在线导航第一页发布后台数据看板，展示站点收录与审核统计" loading="lazy" style="margin-top:1rem;border-radius:12px">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About The Project</span>
+        <h2 id="introTitle">为什么需要“第一页”导航发布</h2>
+        <p>用户打开导航站，目光停留最久的是首屏与第一页。在线导航第一页发布把有限的位置留给真正有用的站点：分类清晰、描述准确、访问稳定。我们不追求收录数量，而是保证第一页的每一个入口都经得起点击。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge">收录标准</span>
+          <h3>内容真实可访问</h3>
+          <p>站点需具备完整首页、清晰导航与有效联系方式，页面无诱导跳转。导航发布前会进行多轮访问检查，确保用户点击后不落入空白页或错误页。</p>
+          <p class="meta">审核维度：可访问性 · 内容完整性</p>
+        </article>
+        <article class="card">
+          <span class="badge">展示规则</span>
+          <h3>第一页优先排序</h3>
+          <p>第一页展示位按分类匹配度、更新频率与访问稳定性综合排序。在线导航第一页发布不设付费插队，位置由站点质量说话，长期维护的站点更容易保持曝光。</p>
+          <p class="meta">排序维度：匹配度 · 活跃度 · 稳定性</p>
+        </article>
+        <article class="card">
+          <span class="badge">用户价值</span>
+          <h3>减少无效点击</h3>
+          <p>导航的价值在于节省时间。我们把工具、资讯、生活服务分区陈列，配合简短描述，让用户在三秒内判断是否进入，降低误点与返回率。</p>
+          <p class="meta">体验维度：分区 · 描述 · 加载速度</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog with filter -->
+  <section id="catalog" aria-labelledby="catalogTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Curated Directory</span>
+        <h2 id="catalogTitle">导航精选：第一页上的优质分类</h2>
+        <p>以下为在线导航第一页发布近期上架的精选分类与代表站点，点击标签可筛选不同方向的导航内容。每一张卡片都对应一次真实的发布记录。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="导航分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tool" aria-pressed="false">效率工具</button>
+        <button class="chip" data-filter="news" aria-pressed="false">资讯阅读</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活服务</button>
+        <button class="chip" data-filter="study" aria-pressed="false">学习资源</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前显示 8 个精选站点。</p>
+      <div class="grid-3" id="catalogGrid">
+        <article class="card" data-cat="tool">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=60" alt="效率工具类导航站点封面，展示在线导航第一页发布的工具分类" loading="lazy"></div>
+          <span class="badge">效率工具</span>
+          <h3>快捷任务面板</h3>
+          <p>将待办、计时与便签聚合在一屏，适合自由职业者作为每日工作起点。已通过第一页展示位审核。</p>
+          <div class="act-row">
+            <button class="act-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">126</span></button>
+            <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="news">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=640&q=60" alt="资讯阅读类导航站点封面，报纸与信息流画面" loading="lazy"></div>
+          <span class="badge">资讯阅读</span>
+          <h3>晨间简报聚合</h3>
+          <p>每日早间汇集多条行业简报，排版克制、无弹窗，适合通勤途中快速浏览当日要点。</p>
+          <div class="act-row">
+            <button class="act-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">89</span></button>
+            <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="life">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=640&q=60" alt="生活服务类导航站点封面，城市生活与店铺场景" loading="lazy"></div>
+          <span class="badge">生活服务</span>
+          <h3>城市生活索引</h3>
+          <p>按街区整理维修、出行与社区活动信息，适合新搬入的住户快速找到本地服务入口。</p>
+          <div class="act-row">
+            <button class="act-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">64</span></button>
+            <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="study">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=640&q=60" alt="学习资源类导航站点封面，学生在图书馆查阅资料" loading="lazy"></div>
+          <span class="badge">学习资源</span>
+          <h3>公开课索引页</h3>
+          <p>汇总多平台公开课目录，按学科与难度分层，方便自主学习者按周安排学习路径。</p>
+          <div class="act-row">
+            <button class="act-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">152</span></button>
+            <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="tool">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=640&q=60" alt="前端开发工具导航站点封面，代码编辑器界面" loading="lazy"></div>
+          <span class="badge">效率工具</span>
+          <h3>开发速查手册</h3>
+          <p>常用语法与命令速查，支持关键词定位，是不少开发者长期固定在浏览器第一页的工具站。</p>
+          <div class="act-row">
+            <button class="act-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">203</span></button>
+            <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="news">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=640&q=60" alt="深度报道类导航站点封面，杂志与阅读场景" loading="lazy"></div>
+          <span class="badge">资讯阅读</span>
+          <h3>深度报道书签</h3>
+          <p>收藏值得二次阅读的长报道，按主题归档，适合希望远离碎片信息的读者作为固定入口。</p>
+          <div class="act-row">
+            <button class="act-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">77</span></button>
+            <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="life">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=640&q=60" alt="家庭食谱生活服务导航站点封面，餐桌与食材" loading="lazy"></div>
+          <span class="badge">生活服务</span>
+          <h3>家常食谱导航</h3>
+          <p>按食材与耗时分类的家常菜谱索引，步骤清晰、配图统一，是厨房场景的实用入口。</p>
+          <div class="act-row">
+            <button class="act-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">118</span></button>
+            <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="study">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=640&q=60" alt="语言学习资源导航站点封面，书桌与笔记" loading="lazy"></div>
+          <span class="badge">学习资源</span>
+          <h3>语言学习书架</h3>
+          <p>整合适配不同水平的语言学习站点，包含听力、阅读与词汇工具，适合制定阶段目标。</p>
+          <div class="act-row">
+            <button class="act-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">95</span></button>
+            <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="act-row" style="margin-top:1.4rem">
+        <button class="act-btn" id="copyBtn">复制本页链接</button>
+        <button class="act-btn" id="shareBtn">分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Publishing Flow</span>
+        <h2 id="flowTitle">在线导航第一页发布的四步流程</h2>
+        <p>从准备材料到第一页展示，流程被拆成四步，每一步都有明确的检查点。站长可按顺序推进，减少反复修改。</p>
+      </div>
+      <ol class="steps">
+        <li><strong>准备站点资料：</strong>准备站点名称、一句话简介、主分类与备用分类、图标或封面图。简介建议控制在四十字以内，说明站点解决什么问题。资料越准确，审核反馈越少。</li>
+        <li><strong>填写发布表单：</strong>在提交入口填写访问地址与联系方式，选择希望进入的第一页分类。若站点同时覆盖多个方向，可设置主分类优先展示，避免分类混乱。</li>
+        <li><strong>等待人工审核：</strong>审核员会检查页面可访问性、内容完整度与跳转行为，平均十八小时给出结果。未通过的站点会收到具体原因，修改后可再次提交。</li>
+        <li><strong>上架与维护：</strong>通过后站点进入导航分类并有机会出现在第一页。后续若站点改版或长期无法访问，可在维护入口更新信息，保持展示稳定。</li>
+      </ol>
+      <div class="grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>提交前自查清单</h3>
+          <p>首页可正常打开 · 无强制跳转 · 描述与实际内容一致 · 移动端可浏览 · 无大量遮挡弹窗 · 图标清晰不模糊。</p>
+        </article>
+        <article class="card">
+          <h3>常见退回原因</h3>
+          <p>描述夸大与内容不符、站点仅剩域名占位页、分类选择与实际方向偏差过大、存在自动下载行为。按要求调整后重新提交即可。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Industry Notes</span>
+        <h2 id="newsTitle">导航发布动态与站长观察</h2>
+        <p>围绕在线导航第一页发布，我们持续记录分类调整、审核规则变化与站长实践，帮助提交者理解第一页的展示逻辑。</p>
+      </div>
+      <ul class="news-list">
+        <li><span class="date">2026-11-28</span><a href="#flow">第一页展示位新增“移动端体验”检查项</a><span class="meta">审核规则</span></li>
+        <li><span class="date">2026-11-19</span><a href="#catalog">效率工具分类合并两组重复入口，导航更紧凑</a><span class="meta">分类调整</span></li>
+        <li><span class="date">2026-11-07</span><a href="#intro">关于导航发布描述字数的建议：四十字以内更易读</a><span class="meta">发布指南</span></li>
+        <li><span class="date">2026-10-25</span><a href="#faq">长期无法访问的站点将被移出第一页，维护入口开放</a><span class="meta">维护通知</span></li>
+        <li><span class="date">2026-10-12</span><a href="#join">秋季站点提交量上升，审核时长仍稳定在一天内</a><span class="meta">运营数据</span></li>
+      </ul>
+      <div class="grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>观察一：第一页位置有限，质量优先</h3>
+          <p>导航首页的展示位始终有限，在线导航第一页发布坚持按分类匹配与站点质量排序。对站长而言，与其反复提交，不如先把首页结构、加载速度与描述打磨到位，一次通过更省时间。</p>
+        </article>
+        <article class="card">
+          <h3>观察二：移动端访问已成主流</h3>
+          <p>近期提交的站点中，移动端可正常浏览的比例明显提升。审核时也会用手机尺寸实际打开，检查导航是否折叠合理、文字是否过小。移动端体验良好的站点，更容易留在第一页。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faqTitle">关于导航发布的高频问题</h2>
+        <p>以下是提交者最常询问的问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线导航第一页发布是否收费？</button>
+          <div class="faq-a"><p>基础收录与第一页展示位均不收取费用。位置依据分类匹配度、站点活跃度与访问稳定性排序，不提供付费插队，也不保证长期固定位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个站点可以提交多个分类吗？</button>
+          <div class="faq-a"><p>可以设置一个主分类与至多两个备选分类。主分类决定第一页默认展示位置，备选分类用于用户筛选时补充出现，避免同一站点在页面中重复堆叠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">审核通常需要多久？</button>
+          <div class="faq-a"><p>正常情况下在十八小时内完成。提交量集中时可能延长至两天，审核结果会通过预留联系方式通知，未通过会附带具体原因与修改建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站点改版后需要重新提交吗？</button>
+          <div class="faq-a"><p>无需重新提交，可在维护入口更新名称、描述与封面图。若访问地址发生变化，请及时修改，以免用户点击后无法打开而被移出第一页。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提高进入第一页的机会？</button>
+          <div class="faq-a"><p>先确保首页可稳定访问，描述准确不夸大，分类选择贴合实际方向，并优化移动端浏览体验。持续更新内容的站点在排序中更有优势。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">把你的站点送上第一页</h2>
+          <p>填写站点名称、访问地址与一句话简介，即可进入在线导航第一页发布的审核队列。我们会在收到后尽快检查，并把结果反馈给你。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-ghost" id="openSubmit">打开提交入口</button>
+          <button class="btn btn-primary" id="reportBtn" style="background:var(--accent);box-shadow:0 6px 16px rgba(232,131,58,.3)">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>第一页导航工作室</h3>
+        <p style="font-size:.9rem;color:#a9bdd9">专注在线导航第一页发布与站点收录服务，整理效率工具、资讯阅读、生活服务与学习资源，让优质站点被更快发现。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">关于发布</a></li>
+          <li><a href="#catalog">导航精选</a></li>
+          <li><a href="#flow">发布流程</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">提交站点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#catalog">分类筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 第一页导航工作室 · 在线导航第一页发布</span>
+      <span>内容仅供导航发布交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  if(navToggle&&navLinks){
+    navToggle.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+    });
+    navLinks.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  }
+
+  // Active nav highlight
+  var sections=document.querySelectorAll('main section[id]');
+  var navAs=navLinks?navLinks.querySelectorAll('a'):[];
+  if('IntersectionObserver' in window&&sections.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAs.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s)});
+  }
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  // Filter
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#catalogGrid .card');
+  var hint=document.getElementById('resultHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false')});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var count=0;
+      cards.forEach(function(card){
+        var show=f==='all'||card.getAttribute('data-cat')===f;
+        card.style.display=show?'':'none';
+        if(show)count++;
+      });
+      if(hint)hint.textContent='当前显示 '+count+' 个精选站点。';
+    });
+  });
+
+  // Like / Save
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      btn.firstChild.textContent=liked?'♥ 已赞 ':'♡ 点赞 ';
+      numEl.textContent=liked?n+1:n-1;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  // Copy / Share
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板')},function(){showToast('复制失败，请手动复制地址栏链接')});
+      }else{
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  }
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:document.title,url:location.href}).catch(function(){});
+      }else{
+        showToast('已生成分享提示：可复制本页链接发送给同事');
+      }
+    });
+  }
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      if(open){
+        a.style.maxHeight=a.scrollHeight+'px';
+      }else{
+        a.style.maxHeight='0px';
+      }
+    });
+  });
+
+  // Submit / report modal via toast
+  var openSubmit=document.getElementById('openSubmit');
+  if(openSubmit){
+    openSubmit.addEventListener('click',function(){
+      showToast('提交入口已开启：请准备好站点名称、访问地址与一句话简介');
+    });
+  }
+  var reportBtn=document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click',function(){
+      showToast('反馈已记录，我们会在一个工作日内核查该站点');
+    });
+  }
+
+  // To top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show')}else{toTop.classList.remove('show')}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
